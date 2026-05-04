@@ -9,7 +9,7 @@ export default function ProductDetails() {
   const [product, setProduct] = useState(null);
 
  useEffect(() => {
-  fetch(`https://dzshop-backend1.onrender.com/api/products/${id}`)
+  fetch(`${import.meta.env.VITE_API_URL}/products`)
     .then(res => res.json())
     .then(data => setProduct(data));
 }, [id]);

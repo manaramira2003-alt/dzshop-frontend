@@ -17,7 +17,7 @@ export default function App() {
   const [sort, setSort] = useState('default');
 
   return (
-    <CartProvider>
+    
       <Router>
         <div className="min-h-screen flex flex-col bg-gray-50">
           {/* مرر search و sort لـ Navbar */}
@@ -42,6 +42,6 @@ export default function App() {
           <Footer />
         </div>
       </Router>
-    </CartProvider>
+   
   );
 }
